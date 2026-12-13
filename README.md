@@ -1,5 +1,5 @@
 
-👋 Hi, I'm Ahmed Mokhtar  
+# 👋 Hi, I'm Ahmed Mokhtar  
 AI Engineer from Cairo, Egypt · Computer Science Graduate
 
 I build practical AI solutions using Python, focusing on Machine Learning, Deep Learning, Computer Vision, and Generative AI.
