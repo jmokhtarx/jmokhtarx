@@ -1,6 +1,5 @@
 # Ahmed Mokhtar
 
-## Introduction
 
 👋 Hi, I'm Ahmed Mokhtar  
 AI Engineer from Cairo, Egypt · Computer Science Graduate
