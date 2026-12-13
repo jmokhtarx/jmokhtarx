@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Ahmed Mokhtar Gaber  
-AI Engineer from Cairo, Egypt · Computer Science Graduate
+**AI Engineer** from Cairo, Egypt · Computer Science Graduate
 
 I build practical AI solutions with Python, focusing on Machine Learning, Deep Learning, Computer Vision, and Generative AI, including LLMs, RAG, and AI agents.
 
