@@ -5,7 +5,7 @@ I build practical AI solutions with Python, focusing on Machine Learning, Deep L
 
 📧 [am1429017@gmail.com](mailto:am1429017@gmail.com)  |  [LinkedIn](https://www.linkedin.com/in/ahmed-mokhtar-429045453/)  |  [X](https://x.com/jmokhtarx)
 
-🛠 Tech Stack
+## 🛠 Tech Stack
 
 **Languages & Programming**
 
